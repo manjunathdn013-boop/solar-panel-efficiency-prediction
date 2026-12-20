@@ -106,7 +106,7 @@ with tab1:
     corr.round(3),
     use_container_width=True
 )
-    )
+    
 
     st.write(
         "Observation: Max Power and Short Circuit Current "
