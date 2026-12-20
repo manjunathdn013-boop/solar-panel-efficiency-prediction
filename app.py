@@ -103,12 +103,9 @@ with tab1:
     ])
 
     st.dataframe(
-        corr.style.background_gradient(
-            cmap="coolwarm",
-            vmin=-1,
-            vmax=1
-        ).format("{:.3f}"),
-        use_container_width=True
+    corr.round(3),
+    use_container_width=True
+)
     )
 
     st.write(
